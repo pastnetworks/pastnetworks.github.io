@@ -20,12 +20,11 @@ If you are offered a place, your participation will be confirmed upon payment of
 <!-- Complete the [application form](https://docs.google.com/forms/d/e/1FAIpQLSd4EAUy-KoE0amplZNeL91-wuxI0rsEt7qMfXKenRj-8FVQEg/viewform?usp=dialog). --> 
 <!-- Complete the [application form](https://docs.google.com/forms/d/e/1FAIpQLScRwiSxn8N7E7KRjwP2v8M1zaEqrbR5oXoBeUb0kbnP5AuZtg/viewform?usp=sf_link). --> 
 
-
-<!-- ## Important Dates
-* Application deadline: 26 January 2026
-* Conditional offer of place in summer school: 11 February 2026
-* Registration fee payment deadline: 4 March 2026
-* Summer school dates: 16-19 June 2026 --> 
+## Important Dates
+* Application deadline: 25 January 2027
+* Conditional offer of place in summer school: 12 February 2027
+* Registration fee payment deadline: 5 March 2027
+* Summer school dates: 29 June to 2 July 2027
 
 ## Application process
 The application form includes a 400-word motivational statement that should clearly describe why you want to attend the BPNSS, and how you expect to benefit from the experience. No CV or other documentation is required. The submitted application forms will be reviewed by the [organizing committee](/team/#people), who will offer places and create a waiting list.
