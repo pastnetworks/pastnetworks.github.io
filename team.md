@@ -156,6 +156,12 @@ _____
 
 _____
 
+[<img src="/assets/img/institutions-logos/square/QMUL_logo.png" alt="QMUL logo" width="30%"/>](https://www.qmul.ac.uk/)
+
+[Queen Mary University of London](https://www.qmul.ac.uk/)
+
+_____
+
 [<img src="/assets/img/institutions-logos/square/heuristica.png" alt="Heuristica logo" width="30%"/>](https://www.heuristica.barcelona/)
 
 [Heuristica](https://www.heuristica.barcelona/)
