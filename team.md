@@ -136,11 +136,11 @@ _____
 
 [Universitat de Barcelona Institute of Complex Systems (UBICS)](https://ubics.net) 
 
-_____
+<!-- _____ -->
 
-[<img src="/assets/img/institutions-logos/square/lo_unil06_bleu.png" alt="Université de Lausanne logo" width="30%"/>](https://www.unil.ch/index.html)
+<!-- [<img src="/assets/img/institutions-logos/square/lo_unil06_bleu.png" alt="Université de Lausanne logo" width="30%"/>](https://www.unil.ch/index.html) -->
 
-[Université de Lausanne](https://www.unil.ch/index.html)
+<!-- [Université de Lausanne](https://www.unil.ch/index.html) -->
 
 _____
 
