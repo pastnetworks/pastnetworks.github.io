@@ -9,9 +9,9 @@ hide_image: false
 cover: true
 ---
 
-The Barcelona Past Networks Summer School will take place in the city of Barcelona (Spain) in the summer of 2027. 
+The Barcelona Past Networks Summer School will take place in the city of Barcelona (Spain) from 29 June to 2 July 2027.
 
-Applications will open in late autumn 2026, when an online application form will be made available. Places are limited and will be allocated following a review of all applications after the application deadline in January 2027.
+Apply for a place through this online [form](https://forms.gle/b9KFNRE6E9mr2r9W6). Places are limited and will be allocated following a review of all applications after the application deadline in January 2027. 
 
 If you are offered a place, your participation will be confirmed upon payment of the €85 lunch fee.
 
@@ -29,11 +29,11 @@ If you are offered a place, your participation will be confirmed upon payment of
 
 ## Application process
 The application form includes a 400-word motivational statement that should clearly describe why you want to attend the BPNSS, and how you expect to benefit from the experience. No CV or other documentation is required. The submitted application forms will be reviewed by the [organizing committee](/team/#people), who will offer places and create a waiting list.
+Please note the acceptance rate in the previous three editions has been around 30% due to great interest and limited places.
 
 ## Price
 This is a free event and there is no registration fee. Registration includes:
 * All coffee and tea breaks
-* Organised social events
 * One dinner
 * All academic content and materials
 
@@ -60,7 +60,7 @@ Please describe in no more than 200 words your motivation for applying for a bur
 
 ## Financial Support
 
-The free event and the bursaries are made possible thanks to our lecturers donating their time and work, the University of Barcelona providing venues, the [organizing institutions](/team/#made-possible-thanks-to), and thanks to generous support from The Carlsberg Foundation in the context of The Past Social Networks Project (CF21-0382).
+The free event and the bursaries are made possible thanks to our lecturers donating their time and work, the University of Barcelona providing venues, the [organizing institutions](/team/#made-possible-thanks-to), and thanks to the generous support from the Luxembourg Centre for Contemporary and Digital History (C²DH) of the University of Luxembourg. The 2024-2026 editions were made possible thanks to support from The Carlsberg Foundation in the context of The Past Social Networks Project (CF21-0382).
 
 ## Privacy notice
 Your answers to the questions on the application form will be accessed by the organisers as part of the selection process. The information collected via the form will be stored securely in password-protected environments and will not be shared with others. The personal information on the motivation statement and bursary application statement will be stored only until the end of the selection process (February 2027). 
