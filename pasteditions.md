@@ -9,6 +9,8 @@ hide_image: false
 cover: true
 ---
 
+The first three editions of the Barcelona Past Networks Summer School took place in 2024, 2025, and 2026. Satisfaction levels were high: in the final feedback survey, 95% of students said they were satisfied or very satisfied with the school. Further information on the programme and content of each edition is available below. The content is reviewed annually in light of feedback from previous participants. Additional details on the school's organisation and pedagogical principles are discussed in an [IEEE EDUCON paper](https://doi.org/10.1109/EDUCON67543.2026.11574492), published in 2026.
+
  - [Go to 2026 edition](#2026edition) 
  - [Go to 2025 edition](#2025edition) 
  - [Go to 2024 edition](#2024edition) 
